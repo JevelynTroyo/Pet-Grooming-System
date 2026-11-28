@@ -14,4 +14,5 @@ Route::get('/books/{id}', function ($id) {
     return 'You asked for the book number' .$id;
 });
 
-
+Route::get('/books', [BookController::class, 'index'])
+    ->name('books.index');
