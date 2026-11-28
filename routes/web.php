@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Https\Controllers\BookController;
 
 Route::get('/', function () {
     return view('welcome');
