@@ -10,7 +10,7 @@ class BookController extends Controller
     {
         $books = [
            ['title' =>'Noli Me Tangere', 'author' => 'Jose Rizal'],
-           ['tile' => 'florante at laura', 'author' => 'Flancisco Balagtas'],
+           ['title' => 'Florante at laura', 'author' => 'Flancisco Balagtas'],
         ];
         return view('books.index', ['books' => $books]);  
     }    
